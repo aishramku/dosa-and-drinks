@@ -21,4 +21,3 @@ I tested failover by shutting down one server on purpose. The load balancer auto
 
 AWS S3, CloudFront, Route 53, ACM, IAM, EC2, Application Load Balancer, AWS CLI
 
-Watch the demo: https://youtu.be/9lcx_JJ3BvY
